@@ -1,0 +1,15 @@
+.circle{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+#green{
+    background-color: rgb(194, 228, 194);
+}
+#orange{
+    background-color: rgb(183, 164, 128);
+}
+#red{
+    background-color: rgb(195, 120, 120);
+}
